@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Landing Page Website</title>
+
+    <link rel="stylesheet" href="starbucks.css">
+</head>
+<body>
+    <section>
+        <div class="circle"></div>
+        <header>
+            <div class="logo">
+                <img src="images/logo.png" alt="logo">
+            </div>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">What's New</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </header>
+        
+        <div class="content">
+            <div class="textbox">
+                <h2>It's not just Coffee <br> It's <span>Starbucks</span></h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Rerum eos dolores modi quo ducimus perspiciatis,
+                distinctio earum commodi blanditiis corrupti magni a at ipsam ratione nostrum,
+                fugit accusamus facere eligendi!
+                </p>
+                <button>LEARN MORE</button>    
+            </div>
+            <div class="str">
+                <img class="starbucks" src="images/62120-coffee-frappuccino-drink-latte-starbucks-unicorn.png" alt="">
+            </div>
+            
+            <div class="small-starbucks">
+                <ul>
+                    <li><img class="small-sb" src="images/img1.png" onclick="myfun('images/img1.png')"></li>
+                    <li><img class="small-sb" src="images/img2.png" onclick="myfun('images/img2.png')"></li>
+                    <li><img class="small-sb" src="images/img3.png" onclick="myfun('images/img3.png')"></li>
+                </ul>
+            </div>
+
+            <ul class="sci">
+                <li><a href="#"><img src="images/facebook.png" alt=""></a></li>
+                <li><a href="#"><img src="images/twitter.png" alt=""></a></li>
+                <li><a href="#"><img src="images/instagram.png" alt=""></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <script>
+        function myfun(anything) {
+            document.querySelector('.starbucks').src = anything;
+        }
+    </script>
+</body>
+</html>
